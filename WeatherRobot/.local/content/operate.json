@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/operate",
+  "contentType": "Process",
+  "projectId": "2d93a406-f5a8-4cd5-a92c-0658d2456034",
+  "main": "Main.xaml",
+  "dependencies": {
+    "Adrosonic.EmailFileReader.Activities": "[1.0.6]",
+    "UiPath.System.Activities.Runtime": "[25.12.2]",
+    "UiPath.UIAutomation.Activities.Runtime": "26.1.0-preview"
+  },
+  "targetFramework": "Windows",
+  "runtimeOptions": {
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "robotVersion": "26.0.186"
+  },
+  "designOptions": {
+    "projectProfile": "Development",
+    "fileInfoCollection": []
+  }
+}

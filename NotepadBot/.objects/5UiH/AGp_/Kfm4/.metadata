@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Untitled - Notepad",
+  "Type": "Screen",
+  "Id": "Kfm4HXTbzEeyh6s-hFZnLw",
+  "Reference": "YXycJrFmPEy9KmXbimcO2Q/Kfm4HXTbzEeyh6s-hFZnLw",
+  "ParentRef": "YXycJrFmPEy9KmXbimcO2Q/AGp_xmsBZUywgs7CVE1A3w",
+  "Created": "2026-02-24T12:16:29.1003276Z",
+  "Updated": "2026-02-24T12:16:29.1003276Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

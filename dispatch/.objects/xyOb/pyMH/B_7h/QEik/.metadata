@@ -1,0 +1,14 @@
+﻿{
+  "Name": "February",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QEikLKxS3UCrbL9iLfd7oQ",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/QEikLKxS3UCrbL9iLfd7oQ",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:34:53.949404Z",
+  "Updated": "2026-04-21T13:34:53.949404Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

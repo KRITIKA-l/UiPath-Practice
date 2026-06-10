@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LIn-hiTOHEGyETwAxHRUVQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt4154796" CVScreenId="1514c3af-e685-41ac-8340-08d02c7f4e06" CvTextArea="1311, 407, 75, 22" CvTextArgument="8.4/10" CvType="Text" DesignTimeRectangle="1314, 404, 39, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='8.4' parentid='__next' tag='SPAN' type='' class='sc-4dc495c1-1 lbQcRY' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='8.4' /&gt;" Guid="2d87b759-1b18-46f6-9766-988f71503168" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Avengers: Endgame (2019) - IMDb' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1514c3af-e685-41ac-8340-08d02c7f4e06" CvTextArea="1267, 380, 120, 16" CvTextArgument="IMDb RATING" CvType="Text" DesignTimeRectangle="1270, 379, 120, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' type='' class='sc-9d3bc82f-1 lhxLQH' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='IMDb RATING' /&gt;" Guid="fad93950-89e2-40c4-a018-376c40dee14c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d52bb9dd0605212c8c3487594c1ad717.jpg" xmlns="">0GbVbzmmvwUKbKEi0FydzSg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

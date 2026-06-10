@@ -1,0 +1,14 @@
+﻿{
+  "Name": "June",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pWzfgZmo4k6m5VzNZgA1sw",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/pWzfgZmo4k6m5VzNZgA1sw",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:36:35.6602848Z",
+  "Updated": "2026-04-21T13:36:35.6602848Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

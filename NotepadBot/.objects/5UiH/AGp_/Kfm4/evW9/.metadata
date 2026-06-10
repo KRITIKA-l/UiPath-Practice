@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Hello, Smile(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "evW9fBAhfEWs5QErXYMLAg",
+  "Reference": "YXycJrFmPEy9KmXbimcO2Q/evW9fBAhfEWs5QErXYMLAg",
+  "ParentRef": "YXycJrFmPEy9KmXbimcO2Q/Kfm4HXTbzEeyh6s-hFZnLw",
+  "Created": "2026-02-24T12:50:37.2576035Z",
+  "Updated": "2026-02-24T12:50:37.2576035Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

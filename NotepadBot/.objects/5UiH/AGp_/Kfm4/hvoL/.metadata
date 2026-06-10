@@ -1,0 +1,13 @@
+﻿{
+  "Name": "File",
+  "Type": "Element",
+  "Id": "hvoLsHdatkiF68luwMekAQ",
+  "Reference": "YXycJrFmPEy9KmXbimcO2Q/hvoLsHdatkiF68luwMekAQ",
+  "ParentRef": "YXycJrFmPEy9KmXbimcO2Q/Kfm4HXTbzEeyh6s-hFZnLw",
+  "Created": "2026-02-24T12:42:49.644386Z",
+  "Updated": "2026-02-24T12:42:49.644386Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

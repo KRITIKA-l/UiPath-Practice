@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Microsoft.UI.Content.De…",
+  "Type": "Element",
+  "Id": "MIbPvlsfS0aDdBlWv5ydKA",
+  "Reference": "YXycJrFmPEy9KmXbimcO2Q/MIbPvlsfS0aDdBlWv5ydKA",
+  "ParentRef": "YXycJrFmPEy9KmXbimcO2Q/Kfm4HXTbzEeyh6s-hFZnLw",
+  "Created": "2026-02-24T12:21:04.8162028Z",
+  "Updated": "2026-02-24T12:21:04.8162028Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

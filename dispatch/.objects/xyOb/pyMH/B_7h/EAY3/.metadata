@@ -1,0 +1,14 @@
+﻿{
+  "Name": "October",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "EAY3mLs7MkiUHPeWAwpPeQ",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/EAY3mLs7MkiUHPeWAwpPeQ",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:40:30.5609923Z",
+  "Updated": "2026-04-21T13:40:30.5609923Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

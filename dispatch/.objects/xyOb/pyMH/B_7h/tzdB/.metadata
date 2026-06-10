@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Vendor TaxID",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "tzdB2RNXhUmrjtU84VRsjA",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/tzdB2RNXhUmrjtU84VRsjA",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T12:07:57.7874758Z",
+  "Updated": "2026-04-21T12:07:57.7874758Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

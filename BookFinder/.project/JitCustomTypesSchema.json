@@ -1,0 +1,35 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_4",
+        "hash": "NExtractDataGeneric`1_4|DataTable|8CVBtqRqYPL2BZsynQ7ME86T9ebQXdeYKdvan5uMGg",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "BOOK TITLE",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "AUTHOR NAME",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "RELEASE DATE",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_4|DataTable|9XzThVentvaEvAgON4UtBUwWdlOU7rFpGCuLl6RBY",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}

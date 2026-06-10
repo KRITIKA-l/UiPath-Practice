@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome IMDb Ratings, Reviews, and Where to Watch the Best Movies & TV Shows",
+  "Type": "App",
+  "Id": "ep-9OPki3kq7P_tEriRCdg",
+  "Reference": "Tt67NjaM006pfnfWf3xYwA/ep-9OPki3kq7P_tEriRCdg",
+  "Created": "2026-02-27T23:23:06.6411463Z",
+  "Updated": "2026-02-27T23:23:06.6411463Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

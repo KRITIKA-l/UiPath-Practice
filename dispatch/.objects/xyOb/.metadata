@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Work Items",
+  "Type": "App",
+  "Id": "xyOb6-aGbka7jeiUa5UE_A",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/xyOb6-aGbka7jeiUa5UE_A",
+  "Created": "2026-04-21T10:51:27.9086053Z",
+  "Updated": "2026-04-21T10:51:27.9086053Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

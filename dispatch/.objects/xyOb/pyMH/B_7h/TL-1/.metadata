@@ -1,0 +1,14 @@
+﻿{
+  "Name": "November",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TL-1Z5crq0i93LzEx7IQng",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/TL-1Z5crq0i93LzEx7IQng",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:40:00.5985373Z",
+  "Updated": "2026-04-21T13:40:00.5985373Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

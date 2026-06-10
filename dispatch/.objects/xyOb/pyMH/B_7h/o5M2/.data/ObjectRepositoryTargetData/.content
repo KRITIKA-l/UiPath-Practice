@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8aD8QoZZt0qPwxiEBC9w8w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" DesignTimeRectangle="334, 692, 607, 73" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='controls' idx='3' parentid='searchForm' tag='DIV' /&gt;" Guid="a11c5bad-619e-42e4-8254-1027d07945c6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1f15a92fd3e7c0e06503799e36206e89.jpg" xmlns="">04vXKaqKh9UClFQwYALjW3g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

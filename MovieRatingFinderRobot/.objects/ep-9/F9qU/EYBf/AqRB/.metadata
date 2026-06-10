@@ -1,0 +1,14 @@
+﻿{
+  "Name": "IMDb RATING",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "AqRBlpuQtEiAUgyc6ifkew",
+  "Reference": "Tt67NjaM006pfnfWf3xYwA/AqRBlpuQtEiAUgyc6ifkew",
+  "ParentRef": "Tt67NjaM006pfnfWf3xYwA/EYBfl1hEJk2Hf1CnxUxujA",
+  "Created": "2026-02-27T23:58:13.6839897Z",
+  "Updated": "2026-02-27T23:58:13.6839897Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

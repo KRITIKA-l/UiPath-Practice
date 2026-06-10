@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Save Ctrl+S",
+  "Type": "Element",
+  "Id": "LOX8kELBk06EaSbBisq5gg",
+  "Reference": "YXycJrFmPEy9KmXbimcO2Q/LOX8kELBk06EaSbBisq5gg",
+  "ParentRef": "YXycJrFmPEy9KmXbimcO2Q/Kfm4HXTbzEeyh6s-hFZnLw",
+  "Created": "2026-02-24T12:49:57.6960183Z",
+  "Updated": "2026-02-24T12:49:57.6960183Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "April",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-hV1Dkc-6EueyLYRX328Gw",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/-hV1Dkc-6EueyLYRX328Gw",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:36:01.2816221Z",
+  "Updated": "2026-04-21T13:36:01.2816221Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

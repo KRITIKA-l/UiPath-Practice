@@ -1,0 +1,14 @@
+﻿{
+  "Name": "All",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "IpSLiett80SWD3fDIoejlg",
+  "Reference": "hPBpo-Pkc06kkPASk-YvOQ/IpSLiett80SWD3fDIoejlg",
+  "ParentRef": "hPBpo-Pkc06kkPASk-YvOQ/En7H3PINpkev1lScylFhTQ",
+  "Created": "2026-02-28T08:13:42.8534663Z",
+  "Updated": "2026-02-28T08:13:42.8534663Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "July",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5cHyaQb7N066gpjhQglpDA",
+  "Reference": "0xPYOKHT_EOgGGsSPugKvg/5cHyaQb7N066gpjhQglpDA",
+  "ParentRef": "0xPYOKHT_EOgGGsSPugKvg/B_7h7iLN1EGhpC7hJuWGaQ",
+  "Created": "2026-04-21T13:38:04.8748416Z",
+  "Updated": "2026-04-21T13:38:04.8748416Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
